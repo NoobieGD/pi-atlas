@@ -1,2 +1,2 @@
 // Automatically updated by the public API sharing launcher.
-window.PI_CONFIG = {"apiBase": "https://sociology-introduce-ben-relying.trycloudflare.com", "title": "Pi Atlas", "requirePublicBackend": true};
+window.PI_CONFIG = {"apiBase": "https://properties-parcel-plates-height.trycloudflare.com", "title": "Pi Atlas", "requirePublicBackend": true};
